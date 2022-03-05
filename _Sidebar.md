@@ -18,6 +18,33 @@ OICR14833 was selected from the structural cluster for further characterization 
 ![image](https://user-images.githubusercontent.com/98608778/156897151-a871a160-ce44-4372-96a9-7d3127c65f49.png)
 
 
+Compound ID	     Structure
+ 
+
+Kdisp (µM)
+OICR#	R1	R2	RBBP4-BCL11A 	RBBP4-H3 
+17251	 
+ 
+	103 ± 12	23 ± 1
+18633	 
+ 
+116 ± 31	48 ± 4
+18634	 
+ 
+>130	26 ± 4
+18635	 
+ 
+>130	>130
+18636	 
+ 
+>130	>130
+18637	 
+ 
+>130	42 ± 3
+19018	 
+ 
+>130	46 ± 8
+
 [[Surrounding Chemical Space]]
 
 [[Desirable Compounds Not Yet Synthesised]]
