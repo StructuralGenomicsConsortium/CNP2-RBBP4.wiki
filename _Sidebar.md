@@ -10,6 +10,10 @@ Because of the oncogenic relevance of RBBP4, it was identified as a target of in
 [[What is Known]]
 
 [[Biological Data Not Yet Incorporated into this Wiki]]
+Fluorescence polarization (FP)-based peptide displacement assays were developed for screening RBBP4 in a 384-well format to identify small molecules that bind to the RBBP4 top (BCL11A and H3 peptides) and side (MTA1 peptide) pockets (Table 1). In these assays, binding of the fluorescein-labeled peptides to RBBP4 was assessed by monitoring the increase in the fluorescence polarization signal(Blazer, Li et al. 2017). The unlabeled peptides with the same amino acid sequences were used to displace the labeled peptides as controls (Fig. 1). The KD values were determined for all three FITC-labeled peptides (Fig. 1A, C, E), and confirmation of their displacement by their unlabeled versions indicated that these assays can be used for small molecule screening (Fig. 1B, D, F). The FITC-BCL11A (2-16) peptide was displaced from RBBP4 by unlabeled BCL11A (2-16) (Fig. 1B) and H3 (1-21) (Suppl. Fig. 3) with Kdisp values of 1.2 ± 0.009 µM and 2.5 ± 0.03 µM, respectively. Similarly, unlabeled BCL11A (2-16) displaced FITC-H3 (1-21) peptide with Kdisp of 0.9 ± 0.094 µM (Fig. 1D), indicating that both BCL11A (2-16) and H3 (1-21) compete for binding to the top pocket of RBBP4 as expected. Additionally, unlabeled MTA1 (656-686) peptide displaced FITC-MTA (656-686) from the side pocket of RBBP4 with Kdisp of 0.24 ± 0.02 µM (Fig. 1F). 
+Table 1. Optimized buffer conditions for the FP-based peptide displacement assays.
+![image](https://user-images.githubusercontent.com/98608778/156901543-92d52df9-56b2-4100-a344-fd3d97409186.png)
+
 
 ### Synthetic Chemistry
 [[Synthetic Chemistry Overview]]
