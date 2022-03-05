@@ -20,6 +20,9 @@ Figure 2. Assessing the binding of OICR14833, OICR17251, OICR19098, and OICR1909
 
 Initial focus was on the installation of flexible and basic substituents to increase the interaction of the compound with the surrounding negatively charged environment (Fig. 3). In particular, incorporation in OICR19098 and OICR19099 of a piperidine-4-amine and a 3-amino-pyrrolidine substitution, respectively, that provided best hits in terms of biochemical potency, which may be driven by electrostatic interactions with E395 (Fig. 3). OICR19098 showed Kdisp of 65 ± 4 μM and 4 ± 0.1 μM against RBBP4-BCL11A and RBBP4-H3, respectively (Fig. 2G, 2H & 2I). OICR19099 showed improved Kdisp of 15 ± 0.3 μM and 2 ± 0.03 μM against RBBP4-BCL11A and RBBP4-H3, respectively (Fig. 2J, 2K & 2L). 
 Installation of the two methoxy moieties at positions 6 and 7 were found to be central to the development of a potent inhibitor (Fig. 3). Analogues devoid of the methoxy groups at these positions were found to be less potent and completely insoluble in water. Substitution with different methoxy bioisosteres lead to a substantial decrease in potency. Computational analysis showed that this moiety freezes the conformation of the inhibitor, projecting the methyl groups away from each other in the same plane and making the oxygen lone pairs face each other. Having those two lone pairs in that conformation gives the compound an improved hydrogen bonding ability with Arg-129.
+                                            
+ 
+ 
 
 
 
