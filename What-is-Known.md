@@ -1,0 +1,1 @@
+The crystal structures of RBBP4 in complex with  BCL11A (aa 2-16)(Moody, Lo et al. 2018), H3 (aa 1-21)(Schmitges, Prusty et al. 2011) and MTA1 (aa 656-686) (Alqarni, Murthy et al. 2014) peptides were previously reported. 
