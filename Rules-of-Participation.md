@@ -1,0 +1,1 @@
+Full rules, guidelines and FAQs are available: https://github.com/StructuralGenomicsConsortium/Chemistry_TechOps_HowTo/wiki
